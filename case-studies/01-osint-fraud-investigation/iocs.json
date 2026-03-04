@@ -1,0 +1,8 @@
+{
+  "domains": ["redacted-domain-1", "redacted-domain-2"],
+  "nameservers": ["cloudflare-ns-1", "cloudflare-ns-2"],
+  "registrars": ["GoDaddy", "UOL Host"],
+  "payment_endpoint": "pix.adyen.com/pixqrcodelocation/...",
+  "risk_level": "HIGH",
+  "engagement_type": "Passive OSINT Investigation"
+}

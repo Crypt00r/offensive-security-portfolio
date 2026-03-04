@@ -1,0 +1,5 @@
+secret
+admin
+password
+123456
+jwtsecret
